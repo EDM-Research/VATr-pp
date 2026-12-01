@@ -2,6 +2,19 @@
 
 This repository includes the code for training the VATr++ Styled Handwritten Text Generation model.
 
+## Citation
+```
+@article{Vatr++25,
+  author={Vanherle, Bram and Pippi, Vittorio and Cascianelli, Silvia and Michiels, Nick and Van Reeth, Frank and Cucchiara, Rita},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
+  title={VATr++: Choose Your Words Wisely for Handwritten Text Generation}, 
+  year={2025},
+  volume={47},
+  number={2},
+  pages={934-948},
+  doi={10.1109/TPAMI.2024.3481154}}
+```
+
 ## Installation
 
 ```bash
